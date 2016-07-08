@@ -1,0 +1,1 @@
+https://github.com/Eskimo2016/https-github.com-magiccao-codeforces.wiki.git
