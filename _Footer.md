@@ -1,0 +1,1 @@
+C:\Users\Firefly2015\AppData\Local\Temp\Temp1_https-github.com-magiccao-codeforces-master.zip\https-github.com-magiccao-codeforces-master\LICENSE
